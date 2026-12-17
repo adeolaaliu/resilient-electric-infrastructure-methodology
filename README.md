@@ -1,4 +1,4 @@
-# Methodology
+# Methodology for Resilient Electric Infrastructure
 
 **A Resilient, Data-Driven Framework For Planning, Integrating, And Modernizing Critical Electric Infrastructure That Enhances Grid Reliability And Strengthens The Resilience Of The United States Energy Infrastructure.**
 
@@ -18,7 +18,7 @@ The framework organizes assessment findings into a standardized decision making 
 
 Through this structured planning methodology, modernization activities are guided by consistent engineering principles and measurable infrastructure needs rather than reactive responses to equipment failures or localized operational challenges. This prioritization framework establishes a clear implementation pathway that supports coordinated integration of modern infrastructure technologies while maintaining continuity across the broader electric system.
 
-![Figure 2.1: Methodological framework](assets/figure1.png)
+![Figure 2.1: Methodological framework](/figure1.png)
 
 ## 3.0 Standardizing Infrastructure Integration and Modernization
 
@@ -36,7 +36,7 @@ The framework promotes the coordinated use of modern supervisory control and dat
 
 By embedding intelligent operational coordination within the modernization process, the framework transforms upgraded infrastructure into a resilient and adaptive operating environment capable of supporting both routine system management and emergency response. The operational insights generated through this coordinated approach also provide a continuous stream of performance data that informs ongoing evaluation and refinement of modernization outcomes.
 
-![Figure 2.2: Operational architecture](assets/figure2.png)
+![Figure 2.2: Operational architecture](/figure2.png)
 
 ## 5.0 Establishing Continuous Performance Evaluation
 
@@ -46,7 +46,7 @@ The framework utilizes operational and infrastructure performance data to evalua
 
 By integrating continuous performance evaluation into the modernization lifecycle, the framework establishes a feedback driven process in which operational insights directly inform future planning, integration, and modernization activities. This continuous learning approach ensures that the framework remains adaptive to evolving infrastructure requirements while promoting sustained improvements in the reliability and resilience of critical electric infrastructure.
 
-![Figure 2.3: Modernization lifecycle](assets/figure3.png)
+![Figure 2.3: Modernization lifecycle](/figure3.png)
 
 ## 6 Creating a Replicable Framework for Broad Utility Adoption
 
@@ -54,7 +54,7 @@ The proposed framework is intentionally designed as a **process based and techno
 
 To support implementation across diverse utility environments, the framework adopts a **modular architecture** in which each methodological component performs a distinct function while operating as part of an integrated modernization lifecycle. Infrastructure assessment establishes the evidence base for informed decision making; risk based planning translates assessment findings into modernization priorities; standardized integration ensures interoperability across infrastructure components; intelligent operational coordination strengthens real time system management; and continuous performance evaluation provides the feedback necessary to refine future modernization activities. Because each module is independently structured yet interconnected within a unified framework, utilities can implement the methodology incrementally or comprehensively depending on organizational priorities, available resources, and infrastructure maturity without compromising the integrity of the overall modernization process.
 
-![Figure 2.4: Modular architecture](assets/figure4.png)
+![Figure 2.4: Modular architecture](/figure4.png)
 
 The framework further enhances its adaptability by incorporating **principle based engineering practices** that remain applicable across evolving technologies and operational environments. Decisions are guided by objective performance indicators, interoperability requirements, resilience objectives, and standardized evaluation criteria rather than technology specific solutions. This allows utilities to integrate emerging technologies, accommodate evolving regulatory requirements, and respond to changing operational conditions while preserving a consistent decision making methodology that promotes reliability, resilience, and long term infrastructure sustainability.
 
